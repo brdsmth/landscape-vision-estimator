@@ -1,0 +1,56 @@
+# -------------------------
+# Node / React (frontend)
+# -------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.DS_Store
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Editor settings
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# -------------------------
+# Python / FastAPI (backend)
+# -------------------------
+backend/__pycache__/
+backend/*.py[cod]
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.DS_Store
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+
+# Logs
+backend/*.log
+
+# -------------------------
+# General project ignores
+# -------------------------
+.DS_Store
+*.swp
+*.swo
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# Python virtualenv in root (if created there by accident)
+venv/
+.venv/
+
+# Coverage / test reports
+coverage/
+*.cover
+*.pyc
